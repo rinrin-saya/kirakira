@@ -7012,7 +7012,6 @@ sort: by_weight
 碘乙酰胺	diǎn;ub yǐ;vv xiān;ye àn;on	180
 碘硬脂酸	diǎn;ub yìng;ug zhī;oo suān;yw	45
 碘正离子	diǎn;ub zhèng;av lí;wn zǐ;la	52
-调环酸钙	diào;yk huán;wb suān;yw gài;jg	52
 叠氮硅烷	dié;yq dàn;qh guī;ut wán;hy	230
 迭氮化钡	dié;zf dàn;qh huà;rb bèi;jb	90
 叠氮化钾	dié;yq dàn;qh huà;rb jiǎ;jj	220
@@ -11272,6 +11271,7 @@ sort: by_weight
 天然硼酸	tiān;ad rán;xh péng;uo suān;yw	99
 天然石膏	tiān;ad rán;xh shí;ak gāo;wo	274
 添田霉素	tiān;dx tián;ku méi;ym sù;fx	45
+调环酸钙	tiáo;yk huán;wb suān;yw gài;jg	52
 铁氟化物	tiě;jf fú;qf huà;rb wù;nw	4
 铁氟龙管	tiě;jf fú;qf lóng;yp guǎn;vl	50
 铁硅酸盐	tiě;jf guī;ut suān;yw yán;tm	144
@@ -20200,7 +20200,7 @@ sort: by_weight
 蓖麻油脂肪酸	bì;cb má;ga yóu;dy zhī;oo fáng;of suān;yw	10
 铋镁碳酸氢钠	bì;jb měi;jd tàn;uh suān;yw qīng;qj nà;jn	10
 比浓对数黏度	bǐ;bb nóng;dy duì;yc shù;mw nián;hv dù;gy	10
-吡效隆调吡脲	bǐ;kb xiào;ww lóng;eu diào;yk bǐ;kb niào;ou	10
+吡效隆调吡脲	bǐ;kb xiào;ww lóng;eu tiáo;yk bǐ;kb niào;ou	10
 必需微量元素	bì;xp xū;ye wēi;rj liàng;ol yuán;aw sù;fx	10
 必需脂脂肪酸	bì;xp xū;ye zhī;oo zhī;oo fáng;of suān;yw	10
 铋杂环茂二烯	bì;jb zá;ja huán;wb mào;cg èr;aa xī;hj	10
